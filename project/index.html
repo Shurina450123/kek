@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hackathon Game Site</title>
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.55.2/dist/phaser.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+  <!-- Первый экран -->
+  <section class="hero">
+    <h1>Физика в природе вокруг нас</h1>
+    <style>font-family: "Oswald", sans-serif;</style>
+  </section>
+
+  <!-- Белый фон под картинкой -->
+  <div class="white-bg">
+
+    <!-- Надпись с линиями -->
+    <div class="section-title">
+      <span>Добро пожаловать!</span>
+    </div>
+
+    <!-- Два блока слева и справа -->
+    <section class="content">
+      <div class="block block-left">
+        <h2>Физика в повседневной природе</h2>
+        <p>Физика — это наука, которая объясняет, как устроен мир вокруг нас. Она помогает понять движение воздуха и воды, поведение света и тепла, силу тяжести и магнитные явления. Благодаря физике мы можем наблюдать природу не просто как красивую картину, а как систему, где каждый процесс подчинён законам и закономерностям.</p>
+        <img src="https://example.com/severnoe_sijanie.png" alt="Северное сияние" class="aurora-image">
+
+      </div>
+      <div class="block block-right">
+        <h2>Удивительные эффекты природы</h2>
+        <p>Иногда природа создаёт эффекты, которые кажутся волшебными. Свет преломляется и отражается, воздух и температура влияют на видимые формы и цвета, а взаимодействие магнитных полей с атмосферой порождает удивительные световые картины в небе. Эти явления — прекрасный пример того, как физика объясняет красоту и загадки мира вокруг нас.</p>
+      </div>
+    </section>
+
+    <!-- Контейнер для игры -->
+    <div id="game-container"></div>
+
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>

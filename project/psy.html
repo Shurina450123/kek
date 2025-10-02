@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Северное сияние</title>
+<style>
+body {
+    background-color: antiquewhite;
+    background-image: url('Background2.jpeg');
+    background-size: cover;
+    background-position: center;
+    font-family: Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color:black;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Блок заголовка */
+.header-box {
+    background-color: rgba(255, 252, 169, 0.9);
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    border: 2px solid black;
+    margin-bottom: 20px;
+}
+
+/* Блок определения */
+.definition-box {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 20px;
+    border-radius: 12px;
+    margin: 20px 0;
+    color: #fff;
+    font-size: 1.2rem;
+    border: 2px solid black;
+}
+
+/* Галерея */
+.gallery {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+    margin: 50px 0;
+    flex-wrap: wrap;
+}
+
+.photo-block {
+    flex: 1 1 50%;
+    height: 400px;
+    overflow: hidden;
+    border-radius: 12px;
+    border: 2px solid black;
+
+}
+
+.photo-block img {
+    width: 100%; /* уменьшаем масштаб фото */
+    height:100%;
+    object-fit: cover;
+}
+
+.text-box {
+    flex: 1 1 45%;
+    padding: 20px;
+    background-color: rgba(80, 123, 138, 0.8);
+    border-radius: 12px;
+    border: 2px solid black;
+    text-align: left;
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.text-box p {
+    margin-bottom: 15px;
+}
+
+footer {
+    background-color: rgba(255, 228, 196, 0.8);
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 50px;
+}
+
+footer ul {
+    padding-left: 20px;
+}
+
+/* Адаптивность */
+@media (max-width: 900px) {
+    .gallery {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .photo-block, .text-box {
+        flex: 1 1 100%;
+        max-width: 90%;
+    }
+
+    .text-box {
+        margin-top: 20px;
+    }
+
+} mark {
+            background-color: purple;
+            font-weight: bold;
+        }
+
+        p small {
+            font-size: 0.9em;
+            font-weight: normal;
+        }
+    /* Кнопка Home */
+        .btn-home {
+            display: inline-block;
+            padding: 12px 30px;
+            background: linear-gradient(135deg, #4facfe, #00f2fe);
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 25px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            transition: all 0.3s ease;
+            margin-top: 30px;
+        }
+
+        .btn-home:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+            background: linear-gradient(135deg, #43e97b, #38f9d7);
+        }
+}
+
+.btn-home:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+    background: linear-gradient(135deg, #43e97b, #38f9d7);
+}
+
+</style>
+</head>
+<body>
+<div class="container">
+
+    <!-- Заголовок с боксом -->
+    <div class="header-box">
+        <h1>Северное сияние с точки зрения оптики</h1>
+    </div>
+
+    <!-- Определение с боксом -->
+    <div class="definition-box">
+        <p><mark>Северное сияние</mark> — это свечение в верхних слоях атмосферы, вызванное столкновением заряженных частиц солнечного ветра с атомами и молекулами воздуха. Мы видим его благодаря оптическому процессу: излучению света при переходе атомов и молекул из возбужденного состояния в нормальное.</p>
+    </div>
+
+    <!-- Галерея -->
+    <div class="gallery">
+        <div class="photo-block">
+            <img src="Сияние.png" alt="Северное сияние">
+        </div>
+        <div class="text-box">
+            <h2>Оптика северного сияния</h2>
+            <ol>
+                <li>Излучение атомов и молекул
+                    <ul>
+                        <li>Солнечный ветер «бьет» по атомам кислорода и азота.</li>
+                        <li>Электроны этих атомов возбуждаются, а затем возвращаются обратно.</li>
+                        <li>При этом они испускают фотоны определенного цвета.</li>
+                    </ul>
+                </li>
+                <li>Дисперсия и спектр
+                    <ul>
+                        <li>Сияние состоит из разных спектральных линий.</li>
+                    </ul>
+                </li>
+                <li>Поляризация света
+                    <ul>
+                        <li>Часть северного сияния поляризована.</li>
+                    </ul>
+                </li>
+                <li>Динамика и форма
+                    <ul>
+                        <li>Полосы и «занавесы» сияния распределены вдоль магнитных силовых линий Земли.</li>
+                    </ul>
+                </li>
+            </ol>
+        </div>
+    </div>
+
+    <footer>
+        <h3>Где видно лучше всего?</h3>
+        <ul>
+            <li>В регионах магнитных полюсов (Авроральные овалы).</li>
+            <li>На высоте от 80 до 400 км.</li>
+        </ul>
+    </footer>
+    <a href="index.html" class="btn-home" title="Goes to home page">Home</a>
+</div>
+</body>
+</html>

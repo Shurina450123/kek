@@ -1,0 +1,143 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: black;
+  color: #fff;
+  line-height: 1.6;
+}
+
+/* Первый экран с закруглёнными нижними углами */
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background-image: url('https://opis-cdn.tinkoffjournal.ru/mercury/main_travel_teriberka_-denis-belitsky_shutterstock.qr6v7i4k8l6v.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  overflow: hidden;
+}
+
+.hero h1 {
+  font-size: 4rem;
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+  position: relative;
+  z-index: 2;
+  font-family: "Oswald", sans-serif;
+}
+
+/* Плавное размытие внизу */
+.hero::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 200px; /* регулируем длину размытия */
+  background: linear-gradient(to bottom, rgba(0,0,0,0), #0b3d2e);
+  z-index: 1;
+}
+
+/* Белый фон под картинкой */
+.white-bg {
+  background: linear-gradient(to bottom, #0b3d2e, #0a2e4d, #2e1a4f, #1a3a5f);
+  margin-top: -50px; /* перекрывает нижние закруглённые углы */
+  padding: 60px 40px;
+}
+
+/* Надпись с пунктирными линиями по бокам */
+.section-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 40px 0;
+}
+
+.section-title::before,
+.section-title::after {
+  content: "";
+  flex: 1;
+  border-bottom: 5px dashed #ccc;
+  margin: 0 15px;
+}
+
+.section-title span {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+/* Контейнер для игры */
+#game-container {
+  width: 100%;
+  height: 500px;
+  margin: 50px auto;
+  position: relative;
+  background: transparent; /* прозрачный фон */
+}
+
+#game-container canvas {
+  display: block;
+  background: transparent; /* прозрачный фон */
+  border: none;
+  margin: 0 auto;
+}
+
+/* Основной текст без блоков */
+.content {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+.content h2 {
+  font-size: 2rem;
+  margin-top: 30px;
+  color: aquamarine;
+}
+
+.content p {
+  margin-bottom: 20px;
+}
+
+/* Адаптив */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .white-bg {
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    padding: 30px 20px;
+  }
+
+  .content {
+    padding: 20px 10px;
+  }
+
+  .content h2 {
+    font-size: 1.5rem;
+  }
+}
+
+/* Иконка слева */
+.icon-left {
+  background: none;
+  position: absolute;
+  left: -60px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 50px;
+  height: 50px;
+}
+

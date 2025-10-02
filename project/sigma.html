@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Наш музей</title>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="мираж3.jpg">
+    <style>
+        body {
+            background-color: antiquewhite;
+            background-image: url('Background.jpg');
+            background-size: cover;
+            background-position: center;
+            font-family: Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color:black;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background-color: rgba(255, 252, 169, 0.9);
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        h1, h2, h3 {
+            margin: 10px 0;
+            font-family: "Josefin Sans", sans-serif;
+        }
+
+        /* Галерея — картинка и текст рядом */
+        .gallery {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 20px;
+            margin: 50px 0;
+            flex-wrap: wrap;
+        }
+
+        .photo-block {
+            flex: 1 1 45%;
+            height: 400px;
+            overflow: hidden;
+            border-radius: 12px;
+            border: 2px solid black; /* черная линия */
+        }
+
+        .photo-block img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .text-box {
+            flex: 1 1 45%;
+            padding: 20px;
+            background-color: rgba(80, 123, 138, 0.8);
+            border-radius: 12px;
+            border: 2px solid black; /* черная линия */
+            text-align: left;
+            font-weight: bold;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+
+        .text-box p {
+            margin-bottom: 15px;
+        }
+
+        .definition {
+    padding: 20px;
+    border-radius: 12px;
+    margin: 20px 0;
+    color: #000; /* черный текст для читаемости */
+    font-size: 1.2rem;
+}
+
+        footer {
+            background-color: rgba(255, 228, 196, 0.8);
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 50px;
+        }
+
+        footer ul {
+            padding-left: 20px;
+        }
+
+        mark {
+            background-color: pink;
+            font-weight: bold;
+        }
+
+        p small {
+            font-size: 0.9em;
+            font-weight: normal;
+        }
+
+        /* Кнопка Home */
+        .btn-home {
+            display: inline-block;
+            padding: 12px 30px;
+            background: linear-gradient(135deg, #4facfe, #00f2fe);
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 25px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            transition: all 0.3s ease;
+            margin-top: 30px;
+        }
+
+        .btn-home:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+            background: linear-gradient(135deg, #43e97b, #38f9d7);
+        }
+
+        /* Адаптивность */
+        @media (max-width: 900px) {
+            .gallery {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .photo-block, .text-box {
+                flex: 1 1 100%;
+                max-width: 90%;
+            }
+
+            .text-box {
+                margin-top: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <header>
+        <h1><tt>Миражи: оптическая иллюзия в атмосфере</tt></h1>
+    </header>
+
+    <div class="definition">
+        <h2>Что такое мираж?</h2>
+        <p><mark>Мираж</mark> — это оптическое явление, при котором человек видит ложное изображение предмета или «отражение» неба. Это происходит из-за преломления света в слоях воздуха с разной температурой.</p>
+    </div>
+
+    <!-- Первый блок -->
+    <div class="gallery">
+        <div class="photo-block">
+            <img src="Мираж1.jpg" alt="Водный мираж">
+        </div>
+        <div class="text-box">
+            <h2>Как образуются миражи?</h2>
+            <p>Воздух у поверхности Земли часто нагревается или охлаждается неравномерно. Горячий воздух менее плотный, чем холодный. Когда свет проходит через такие слои, его путь искривляется. Глаз воспринимает изгиб как отражение или перенос объекта в другое место.</p>
+            <p><small>Пример: летом на раскалённом асфальте можно увидеть «лужи», которых нет. Это отражается не вода, а небо.</small></p>
+        </div>
+    </div>
+
+    <!-- Второй блок -->
+    <div class="gallery">
+        <div class="photo-block">
+            <img src="Мираж2.jpg" alt="Мираж в пустыне">
+        </div>
+        <div class="text-box">
+            <h2>Виды миражей:</h2>
+            <h3>Нижний мираж</h3>
+            <ul>
+                <li>Самый распространённый.</li>
+                <li>Кажется, что на дороге есть вода.</li>
+                <li>Причина — горячий воздух на поверхности земли.</li>
+            </ul>
+            <h3>Верхний мираж</h3>
+            <ul>
+                <li>Объекты создаются поднятыми над горизонтом.</li>
+                <li>Чаще всего встречаются в холодных регионах.</li>
+                <li>Например, корабль «плавает» в воздухе.</li>
+            </ul>
+            <h3>Фата-моргана</h3>
+            <ul>
+                <li>Сложный многоуровневый мираж.</li>
+                <li>Изображение предметов сильно искажается, может казаться увеличенным или «двойным».</li>
+                <li>Часто наблюдается над морем или стихийными явлениями.</li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        <h3><u>Примеры из жизни:</u></h3>
+        <ul>
+            <li><b>"Лужи" на раскалённом асфальте летом.</b></li>
+            <li><b>В пустыне караван может казаться окружённым водой.</b></li>
+            <li><b>В море корабли кажутся висящими над горизонтом.</b></li>
+            <li><b>В Арктике иногда можно «увидеть» берег за сотни километров.</b></li>
+        </ul>
+    </footer>
+
+    <!-- Кнопка Home -->
+    <a href="index.html" class="btn-home" title="Goes to home page">Home</a>
+</div>
+</body>
+</html>
